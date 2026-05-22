@@ -1,0 +1,24 @@
+[
+  {
+    "gstin": "27AAPFU0939F1ZV",
+    "status": "ACTIVE",
+    "legalName": "Khushi Enterprises",
+    "tradeName": "Khushi GST Solutions",
+    "taxpayerType": "Regular",
+    "state": "Maharashtra",
+    "registrationDate": "01/07/2017",
+    "address": "123, Business Park, Latur, Maharashtra",
+    "jurisdiction": "Ward A"
+  },
+  {
+    "gstin": "29ABCDE1234F1Z5",
+    "status": "ACTIVE",
+    "legalName": "Global Tech Corp",
+    "tradeName": "Global Tech",
+    "taxpayerType": "Regular",
+    "state": "Karnataka",
+    "registrationDate": "15/08/2018",
+    "address": "Electronic City, Bangalore, Karnataka",
+    "jurisdiction": "Range 5"
+  }
+]
